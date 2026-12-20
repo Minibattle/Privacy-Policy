@@ -12,8 +12,9 @@ This policy covers the game Don't Take Your Headset Off ("the game") on every pl
 - **Height.** Your calibrated height is saved on your device so your body in the game is the right size.
 - **Shooting hand.** The game keeps track of which hand you shoot with most, to set itself up for left- or right-handed play. This is saved on your device.
 - **Save files and settings.** Your progress, the powers you have learned, the time of each save and your chosen settings are saved on your device so you can carry on where you left off.
+- **Eye-tracking.** The game uses eye-tracking on supported devices for gameplay purposes.
 
-The game doesn't use your microphone, camera images, eye tracking, location or contacts. On Quest it has the storage permission so it can read its own game files, and it doesn't look through your personal files.
+The game doesn't use your microphone, camera images, location or contacts. On Quest it has the storage permission so it can read its own game files, and it doesn't look through your personal files.
 
 ## Information sent from your device
 
